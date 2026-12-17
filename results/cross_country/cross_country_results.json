@@ -1,0 +1,1193 @@
+{
+  "note": "Table 2 (58-attribute rules) of original preliminary draft is UNREPRODUCED; feasibility_audit.csv contains newly operationalized rules.",
+  "feasibility_audit": [
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "R0_Uniform_26",
+      "description": "Unconditioned Cartesian product (26 attrs)",
+      "empirical_violations": 0,
+      "valid_cells": 1,
+      "total_cells": 1,
+      "block_survival_ratio": 1.0,
+      "H_after_rule_bits": 74.98421868358294,
+      "N_after_log10": 22.57249902518599,
+      "bits_removed": 0.0
+    },
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "R1_Geo_Hierarchy",
+      "description": "NSS_Region -> State (2-digit prefix) & District nesting (737 valid triplets of 234,900)",
+      "empirical_violations": 0,
+      "valid_cells": 737,
+      "total_cells": 234900,
+      "block_survival_ratio": 0.0031375053214133673,
+      "H_after_rule_bits": 66.66805230489109,
+      "N_after_log10": 20.06908349626744,
+      "bits_removed": 8.316166378691852
+    },
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "R2_Emp_NIC_Gate",
+      "description": "NIC_2008 present iff Principal_Activity in {11,12,21,31,41,51}",
+      "empirical_violations": 0,
+      "valid_cells": 529,
+      "total_cells": 1144,
+      "block_survival_ratio": 0.4624125874125874,
+      "H_after_rule_bits": 73.87147125891858,
+      "N_after_log10": 22.23752867276417,
+      "bits_removed": 1.1127474246643638
+    },
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "R3_Care_Gate",
+      "description": "Caregiver_Available present iff Special_Care_Member == 1",
+      "empirical_violations": 0,
+      "valid_cells": 3,
+      "total_cells": 6,
+      "block_survival_ratio": 0.5,
+      "H_after_rule_bits": 73.98421868358294,
+      "N_after_log10": 22.27146902952201,
+      "bits_removed": 1.0
+    },
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "R4_Dwelling_Gate",
+      "description": "Structure_Type == __NA__ iff Dwelling_Unit == 3 (no dwelling)",
+      "empirical_violations": 0,
+      "valid_cells": 10,
+      "total_cells": 16,
+      "block_survival_ratio": 0.625,
+      "H_after_rule_bits": 74.3061467784703,
+      "N_after_log10": 22.368379042530066,
+      "bits_removed": 0.6780719051126377
+    },
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "R5_SingleHH_Head",
+      "description": "Household_Size == 1 implies Relation_to_Head == 1 (self)",
+      "empirical_violations": 0,
+      "valid_cells": 37,
+      "total_cells": 45,
+      "block_survival_ratio": 0.8222222222222222,
+      "H_after_rule_bits": 74.7018189528822,
+      "N_after_log10": 22.487488235477638,
+      "bits_removed": 0.28239973070072494
+    },
+    {
+      "dataset": "India_TUS_2024",
+      "rule_id": "ALL_Operationalized",
+      "description": "Joint survival after R1..R5 (newly operationalized)",
+      "empirical_violations": 0,
+      "valid_cells": 432759030,
+      "total_cells": 1160894592000,
+      "block_survival_ratio": 0.0003727806408800981,
+      "H_after_rule_bits": 63.594833244413365,
+      "N_after_log10": 19.143952375817364,
+      "bits_removed": 11.389385439169573
+    },
+    {
+      "dataset": "US_ATUS_2024",
+      "rule_id": "U0_Uniform_23",
+      "description": "Unconditioned Cartesian product (23 attrs)",
+      "empirical_violations": 0,
+      "valid_cells": 1,
+      "total_cells": 1,
+      "block_survival_ratio": 1.0,
+      "H_after_rule_bits": 49.752047230876215,
+      "N_after_log10": 14.976858562184855,
+      "bits_removed": 0.0
+    },
+    {
+      "dataset": "US_ATUS_2024",
+      "rule_id": "U1_Labor_Gate",
+      "description": "FT/PT, Multi-job & Major-Ind != -1 iff TELFS in {1,2} (employed)",
+      "empirical_violations": 0,
+      "valid_cells": 107,
+      "total_cells": 630,
+      "block_survival_ratio": 0.16984126984126985,
+      "H_after_rule_bits": 47.19430619889008,
+      "N_after_log10": 14.206901790416483,
+      "bits_removed": 2.557741031986132
+    },
+    {
+      "dataset": "US_ATUS_2024",
+      "rule_id": "U2_School_Gate",
+      "description": "TESCHLVL != -1 iff TESCHENR == 1 (enrolled)",
+      "empirical_violations": 0,
+      "valid_cells": 4,
+      "total_cells": 9,
+      "block_survival_ratio": 0.4444444444444444,
+      "H_after_rule_bits": 48.5821222294339,
+      "N_after_log10": 14.62467604407349,
+      "bits_removed": 1.1699250014423124
+    },
+    {
+      "dataset": "US_ATUS_2024",
+      "rule_id": "U3_Spouse_Gate",
+      "description": "TESPEMPNOT != -1 iff TRSPPRES in {1,2} (spouse/partner present)",
+      "empirical_violations": 0,
+      "valid_cells": 5,
+      "total_cells": 9,
+      "block_survival_ratio": 0.5555555555555556,
+      "H_after_rule_bits": 48.90405032432127,
+      "N_after_log10": 14.72158605708155,
+      "bits_removed": 0.8479969065549501
+    },
+    {
+      "dataset": "US_ATUS_2024",
+      "rule_id": "U4_Child_Gate",
+      "description": "TRYHHCHILD == -1 iff TRCHILDNUM == 0",
+      "empirical_violations": 0,
+      "valid_cells": 10,
+      "total_cells": 16,
+      "block_survival_ratio": 0.625,
+      "H_after_rule_bits": 49.07397532576358,
+      "N_after_log10": 14.77273857952893,
+      "bits_removed": 0.6780719051126377
+    },
+    {
+      "dataset": "US_ATUS_2024",
+      "rule_id": "ALL_Operationalized",
+      "description": "Joint survival after U1..U4 (newly operationalized)",
+      "empirical_violations": 0,
+      "valid_cells": 21400,
+      "total_cells": 816480,
+      "block_survival_ratio": 0.026210072506368802,
+      "H_after_rule_bits": 44.49831238578019,
+      "N_after_log10": 13.39532678454589,
+      "bits_removed": 5.253734845096027
+    }
+  ],
+  "us2024_native": {
+    "n_full": 7669,
+    "n_train": 6135,
+    "n_test": 1534,
+    "kish_neff_full": 4098.853673384444,
+    "unique_profiles_full": 7525,
+    "test_exact_profile_overlap_weighted": 0.018292452382015587,
+    "H_emp_sample_plug_in_bits": 12.437205805213669,
+    "H_max_bits": 49.75204723087621,
+    "N_raw_log10": 14.976858562184853,
+    "H_indep_marginal_full_sdr": {
+      "estimate": 36.14252926195834,
+      "se_sdr": 0.06121750639742359,
+      "ci_low": 36.02254294941939,
+      "ci_high": 36.262515574497286
+    },
+    "H_indep_marginal_test_sdr": {
+      "estimate": 35.930915106377014,
+      "se_sdr": 0.23465205981395704,
+      "ci_low": 35.47099706914166,
+      "ci_high": 36.39083314361237
+    },
+    "chow_liu_alpha_selected": 5.0,
+    "H_chow_liu_test_sdr": {
+      "estimate": 26.965001227490287,
+      "se_sdr": 0.20746766317340715,
+      "ci_low": 26.55836460767041,
+      "ci_high": 27.371637847310165
+    },
+    "H_ar_logit_test_sdr": {
+      "estimate": 26.03147187031437,
+      "se_sdr": 0.24659033614125078,
+      "ci_low": 25.548154811477517,
+      "ci_high": 26.514788929151223
+    },
+    "H_ar_mlp_test_sdr": {
+      "estimate": 33.13885082556622,
+      "se_sdr": 0.17310380241856765,
+      "ci_low": 32.799567372825834,
+      "ci_high": 33.47813427830661
+    },
+    "ar_mlp_unconverged_steps": 0,
+    "ar_mlp_total_steps": 22,
+    "y_arch_k10_continuous_R2_test": 0.6635938853731197,
+    "full_X_arch_acc_test": 0.3858977551233856,
+    "full_X_alloc_R2_test": 0.31276401609552973,
+    "full_X_alloc_JSD_bits_test": 0.10442517361964616,
+    "dib_val_selected": {
+      "val_selected_peak": {
+        "active_codes_te": 26,
+        "H_T_bits": 2.9008754108495958,
+        "I_TY_bits": 0.8853752253602901,
+        "H_Y_bits": 3.1789781141755658,
+        "acc": 0.38855997582533786,
+        "alloc_R2": 0.28638563689394025,
+        "alloc_JSD_bits": 0.10592334411305043,
+        "beta": 12.0,
+        "val_H_T_bits": 2.954073677728979,
+        "val_I_TY_bits": 0.9401793926723371,
+        "val_alloc_R2": 0.29819348736957907,
+        "I_TY_sdr_se": 0.057797235624427463,
+        "I_TY_ci_low": 0.7720926435364123,
+        "I_TY_ci_high": 0.998657807184168,
+        "alloc_R2_sdr_se": 0.017755529479942356,
+        "alloc_R2_ci_low": 0.2515847991132527,
+        "alloc_R2_ci_high": 0.3211864746746267
+      },
+      "val_selected_le6b": {
+        "active_codes_te": 26,
+        "H_T_bits": 2.9008754108495958,
+        "I_TY_bits": 0.8853752253602901,
+        "H_Y_bits": 3.1789781141755658,
+        "acc": 0.38855997582533786,
+        "alloc_R2": 0.28638563689394025,
+        "alloc_JSD_bits": 0.10592334411305043,
+        "beta": 12.0,
+        "val_H_T_bits": 2.954073677728979,
+        "val_I_TY_bits": 0.9401793926723371,
+        "val_alloc_R2": 0.29819348736957907,
+        "I_TY_sdr_se": 0.057797235624427463,
+        "I_TY_ci_low": 0.7720926435364123,
+        "I_TY_ci_high": 0.998657807184168,
+        "alloc_R2_sdr_se": 0.017755529479942356,
+        "alloc_R2_ci_low": 0.2515847991132527,
+        "alloc_R2_ci_high": 0.3211864746746267
+      }
+    },
+    "weighted_mean_minutes_sdr": {
+      "y1_employment": {
+        "estimate": 205.5040950767448,
+        "se_sdr": 3.4092444350765603,
+        "ci_low": 198.82197598399472,
+        "ci_high": 212.18621416949486
+      },
+      "y2_own_use_goods": {
+        "estimate": 0.0,
+        "se_sdr": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "y3_unpaid_domestic": {
+        "estimate": 159.08166247490644,
+        "se_sdr": 2.245192656549367,
+        "ci_low": 154.6810848680697,
+        "ci_high": 163.48224008174319
+      },
+      "y4_unpaid_care": {
+        "estimate": 30.585055274481256,
+        "se_sdr": 1.215339498070259,
+        "ci_low": 28.20298985826355,
+        "ci_high": 32.96712069069896
+      },
+      "y5_volunteer_trainee": {
+        "estimate": 18.616696893742642,
+        "se_sdr": 1.036503887042837,
+        "ci_low": 16.585149275138683,
+        "ci_high": 20.6482445123466
+      },
+      "y6_learning": {
+        "estimate": 25.22722207635389,
+        "se_sdr": 1.6518365657976293,
+        "ci_low": 21.989622407390534,
+        "ci_high": 28.464821745317245
+      },
+      "y7_socializing_comm": {
+        "estimate": 53.14717556174041,
+        "se_sdr": 1.517848947647968,
+        "ci_low": 50.1721916243504,
+        "ci_high": 56.122159499130426
+      },
+      "y8_culture_leisure": {
+        "estimate": 268.7985446808684,
+        "se_sdr": 3.0084546142166153,
+        "ci_low": 262.90197363700383,
+        "ci_high": 274.695115724733
+      },
+      "y9_self_care": {
+        "estimate": 679.0395479611624,
+        "se_sdr": 2.703883701241209,
+        "ci_low": 673.7399359067297,
+        "ci_high": 684.3391600155951
+      }
+    }
+  },
+  "in_us_2024_matched": {
+    "summary": [
+      {
+        "sample": "IN2024_15p",
+        "n_total": 388890,
+        "n_test": 78373,
+        "H_max_7attr_bits": 10.813781191217036,
+        "H_indep_marg_bits": 8.874832623174985,
+        "H_cl_te_bits": 8.18906577789852,
+        "H_ar_logit_te_bits": 8.085494365630803,
+        "full_7attr_alloc_R2": 0.4912696017786161,
+        "full_7attr_JSD": 0.08205499927450333,
+        "dib_le6b_H_T": 4.574506686175858,
+        "dib_le6b_I_TY": 1.2827124359851272,
+        "dib_le6b_R2": 0.5084347244988539,
+        "dib_max_H_T": 4.574506686175858,
+        "dib_max_R2": 0.5084347244988539
+      },
+      {
+        "sample": "US2024_15p",
+        "n_total": 7669,
+        "n_test": 1534,
+        "H_max_7attr_bits": 10.228818690495881,
+        "H_indep_marg_bits": 9.223883070997255,
+        "H_cl_te_bits": 8.43496139924889,
+        "H_ar_logit_te_bits": 8.200719199840268,
+        "full_7attr_alloc_R2": 0.2781109605926412,
+        "full_7attr_JSD": 0.11454463508201351,
+        "dib_le6b_H_T": 2.7572456760276527,
+        "dib_le6b_I_TY": 0.7511670451255816,
+        "dib_le6b_R2": 0.2658861835460753,
+        "dib_max_H_T": 2.7572456760276527,
+        "dib_max_R2": 0.2658861835460753
+      }
+    ],
+    "transfer": [
+      {
+        "train_source": "IN2024_15p",
+        "test_target": "IN2024_15p",
+        "CL_cross_entropy_bits": 8.18906577789852,
+        "HGB_arch_acc": 0.5906307274896168,
+        "HGB_alloc_R2": 0.49940100224303563,
+        "HGB_alloc_JSD_bits": 0.08035746601567387
+      },
+      {
+        "train_source": "IN2024_15p",
+        "test_target": "US2024_15p",
+        "CL_cross_entropy_bits": 11.441275315018075,
+        "HGB_arch_acc": 0.18808960707427952,
+        "HGB_alloc_R2": 0.12732145772210357,
+        "HGB_alloc_JSD_bits": 0.13717275191161757
+      },
+      {
+        "train_source": "US2024_15p",
+        "test_target": "IN2024_15p",
+        "CL_cross_entropy_bits": 11.278148211016308,
+        "HGB_arch_acc": 0.32041932358964664,
+        "HGB_alloc_R2": 0.23769801688589776,
+        "HGB_alloc_JSD_bits": 0.117706906928352
+      },
+      {
+        "train_source": "US2024_15p",
+        "test_target": "US2024_15p",
+        "CL_cross_entropy_bits": 8.434961410198348,
+        "HGB_arch_acc": 0.3839817005353945,
+        "HGB_alloc_R2": 0.28736404920895875,
+        "HGB_alloc_JSD_bits": 0.11260610427904022
+      }
+    ]
+  },
+  "mtus_and_5country": {
+    "mtus_cascades": [
+      {
+        "sample": "AR2021",
+        "n_good": 14164,
+        "n_test": 2833,
+        "H_max_bits": 21.813781191217036,
+        "H_indep_marg_bits": 17.499422696233694,
+        "H_cl_te_bits": 11.193924911123759,
+        "H_cl_ci_low": 11.059874087071814,
+        "H_cl_ci_high": 11.315284783616342,
+        "H_ar_logit_te_bits": 10.75514278258074,
+        "H_ar_ci_low": 10.589440499201729,
+        "H_ar_ci_high": 10.894339929459342,
+        "dib_max_H_T": 5.262005342166029,
+        "dib_max_I_TY": 0.9756632012496985,
+        "dib_max_R2": 0.17573378368071602
+      },
+      {
+        "sample": "CA2010",
+        "n_good": 15232,
+        "n_test": 3046,
+        "H_max_bits": 21.983706192659348,
+        "H_indep_marg_bits": 17.206135809339422,
+        "H_cl_te_bits": 10.065295967164282,
+        "H_cl_ci_low": 9.929640410832535,
+        "H_cl_ci_high": 10.215110552045173,
+        "H_ar_logit_te_bits": 9.352328483925987,
+        "H_ar_ci_low": 9.219850607992415,
+        "H_ar_ci_high": 9.489651369885252,
+        "dib_max_H_T": 5.132139788624434,
+        "dib_max_I_TY": 0.8212114132330665,
+        "dib_max_R2": 0.18082954671561613
+      },
+      {
+        "sample": "US2024",
+        "n_good": 7342,
+        "n_test": 1468,
+        "H_max_bits": 20.720671786825555,
+        "H_indep_marg_bits": 17.1954224458378,
+        "H_cl_te_bits": 10.157796817830224,
+        "H_cl_ci_low": 9.867093827383997,
+        "H_cl_ci_high": 10.472707375784255,
+        "H_ar_logit_te_bits": 9.491258228732718,
+        "H_ar_ci_low": 9.253215450955187,
+        "H_ar_ci_high": 9.732750317362074,
+        "dib_max_H_T": 2.5523964051079,
+        "dib_max_I_TY": 0.6940605478498335,
+        "dib_max_R2": 0.15301526737908944
+      },
+      {
+        "sample": "ZA2010",
+        "n_good": 38938,
+        "n_test": 7794,
+        "H_max_bits": 21.457637380991763,
+        "H_indep_marg_bits": 17.773200227158146,
+        "H_cl_te_bits": 11.719017724265623,
+        "H_cl_ci_low": 11.590583420850628,
+        "H_cl_ci_high": 11.825419790870477,
+        "H_ar_logit_te_bits": 11.031073485309381,
+        "H_ar_ci_low": 10.89706156733192,
+        "H_ar_ci_high": 11.143934058440138,
+        "dib_max_H_T": 5.094647735321108,
+        "dib_max_I_TY": 0.7913382558474131,
+        "dib_max_R2": 0.25672968087604997
+      }
+    ],
+    "mtus_portability": [
+      {
+        "train_source": "AR2021",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 11.193924911123759,
+        "HGB_alloc_R2": 0.1802546494416295,
+        "HGB_alloc_JSD_bits": 0.16101111729655876
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 16.08210114361619,
+        "HGB_alloc_R2": 0.10701367977822396,
+        "HGB_alloc_JSD_bits": 0.16387231456839257
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 14.381569878590025,
+        "HGB_alloc_R2": 0.1080029318411393,
+        "HGB_alloc_JSD_bits": 0.16504778870722486
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 14.432267113697469,
+        "HGB_alloc_R2": 0.14989815647739924,
+        "HGB_alloc_JSD_bits": 0.15449964064524113
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 18.496303858371142,
+        "HGB_alloc_R2": 0.12022613406642224,
+        "HGB_alloc_JSD_bits": 0.17852109707034092
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 10.065295967164282,
+        "HGB_alloc_R2": 0.17465054128996915,
+        "HGB_alloc_JSD_bits": 0.15452002708468796
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 11.217325420907583,
+        "HGB_alloc_R2": 0.14060413597571897,
+        "HGB_alloc_JSD_bits": 0.16047668416511454
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 23.682127855177146,
+        "HGB_alloc_R2": 0.09267594278757763,
+        "HGB_alloc_JSD_bits": 0.15870041218308759
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 17.069986036086025,
+        "HGB_alloc_R2": 0.12148290344879864,
+        "HGB_alloc_JSD_bits": 0.17662623123778262
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 12.140844162100233,
+        "HGB_alloc_R2": 0.1250196707758201,
+        "HGB_alloc_JSD_bits": 0.16029154426280942
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 10.157796817830224,
+        "HGB_alloc_R2": 0.15447526245457377,
+        "HGB_alloc_JSD_bits": 0.15736057755721242
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 18.3245080425855,
+        "HGB_alloc_R2": 0.14051342152191926,
+        "HGB_alloc_JSD_bits": 0.15540833459612985
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 13.154588862756022,
+        "HGB_alloc_R2": 0.1320443038325616,
+        "HGB_alloc_JSD_bits": 0.1699528027954353
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 15.364632784869272,
+        "HGB_alloc_R2": 0.08608443433946522,
+        "HGB_alloc_JSD_bits": 0.15769901367796543
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 13.62643194626871,
+        "HGB_alloc_R2": 0.11383911106481404,
+        "HGB_alloc_JSD_bits": 0.15694663535803446
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 11.719017724265623,
+        "HGB_alloc_R2": 0.2507773765185489,
+        "HGB_alloc_JSD_bits": 0.13274426452316762
+      }
+    ],
+    "five_country_portability": [
+      {
+        "train_source": "IN2024_13p",
+        "test_target": "IN2024_13p",
+        "CL_cross_entropy_bits": 7.344968144939806,
+        "HGB_macro_R2": 0.5733183136000498,
+        "HGB_macro_JSD_bits": 0.04809415699031254
+      },
+      {
+        "train_source": "IN2024_13p",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 10.478232857346141,
+        "HGB_macro_R2": 0.015490626975026567,
+        "HGB_macro_JSD_bits": 0.08920116697915394
+      },
+      {
+        "train_source": "IN2024_13p",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 9.595714327650054,
+        "HGB_macro_R2": 0.08352684178330227,
+        "HGB_macro_JSD_bits": 0.09588654510527436
+      },
+      {
+        "train_source": "IN2024_13p",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 11.77685839100548,
+        "HGB_macro_R2": -0.08413060996843091,
+        "HGB_macro_JSD_bits": 0.09582677109480389
+      },
+      {
+        "train_source": "IN2024_13p",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 8.68947667285084,
+        "HGB_macro_R2": 0.11578641572017712,
+        "HGB_macro_JSD_bits": 0.08083615330409671
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "IN2024_13p",
+        "CL_cross_entropy_bits": 10.468136005101009,
+        "HGB_macro_R2": 0.23368573756305588,
+        "HGB_macro_JSD_bits": 0.075663564748331
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 7.587318580175307,
+        "HGB_macro_R2": 0.21718130330613739,
+        "HGB_macro_JSD_bits": 0.07579390720163812
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 8.838267942202386,
+        "HGB_macro_R2": 0.15139746206662108,
+        "HGB_macro_JSD_bits": 0.08900473296272836
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 8.722523812458707,
+        "HGB_macro_R2": 0.18370182108309763,
+        "HGB_macro_JSD_bits": 0.07962001912798355
+      },
+      {
+        "train_source": "US2024",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 10.72528640236413,
+        "HGB_macro_R2": 0.17502331776035696,
+        "HGB_macro_JSD_bits": 0.07563952181483999
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "IN2024_13p",
+        "CL_cross_entropy_bits": 8.412153892905714,
+        "HGB_macro_R2": 0.3588677141836787,
+        "HGB_macro_JSD_bits": 0.07185285603749866
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 8.228576483390029,
+        "HGB_macro_R2": 0.17777060957527524,
+        "HGB_macro_JSD_bits": 0.08206726199607427
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 8.105622100853305,
+        "HGB_macro_R2": 0.2048146964393519,
+        "HGB_macro_JSD_bits": 0.08804429593843154
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 8.718567486552857,
+        "HGB_macro_R2": 0.13703559771746454,
+        "HGB_macro_JSD_bits": 0.08539722544014752
+      },
+      {
+        "train_source": "AR2021",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 8.708311494496478,
+        "HGB_macro_R2": 0.23913468471589316,
+        "HGB_macro_JSD_bits": 0.07303937690799936
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "IN2024_13p",
+        "CL_cross_entropy_bits": 13.035192226260575,
+        "HGB_macro_R2": 0.15011996698683172,
+        "HGB_macro_JSD_bits": 0.08117684620324385
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 8.731366045731846,
+        "HGB_macro_R2": 0.21046229993045407,
+        "HGB_macro_JSD_bits": 0.07689212811258578
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 9.698244375492314,
+        "HGB_macro_R2": 0.13554441061059785,
+        "HGB_macro_JSD_bits": 0.09034070475236591
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 7.445821263979068,
+        "HGB_macro_R2": 0.23852187101518674,
+        "HGB_macro_JSD_bits": 0.07530678818597926
+      },
+      {
+        "train_source": "CA2010",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 16.327882641174128,
+        "HGB_macro_R2": 0.12536716971780126,
+        "HGB_macro_JSD_bits": 0.07721995947062607
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "IN2024_13p",
+        "CL_cross_entropy_bits": 8.140874185218399,
+        "HGB_macro_R2": 0.3851629440595682,
+        "HGB_macro_JSD_bits": 0.06465411487322467
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "US2024",
+        "CL_cross_entropy_bits": 10.28127232334474,
+        "HGB_macro_R2": 0.16851794481121618,
+        "HGB_macro_JSD_bits": 0.07937464119692977
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "AR2021",
+        "CL_cross_entropy_bits": 9.318085814570978,
+        "HGB_macro_R2": 0.17387258517536341,
+        "HGB_macro_JSD_bits": 0.09010408636911235
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "CA2010",
+        "CL_cross_entropy_bits": 10.832507948357705,
+        "HGB_macro_R2": 0.1089793597777976,
+        "HGB_macro_JSD_bits": 0.08407712506342717
+      },
+      {
+        "train_source": "ZA2010",
+        "test_target": "ZA2010",
+        "CL_cross_entropy_bits": 7.688348603650063,
+        "HGB_macro_R2": 0.2949895963641107,
+        "HGB_macro_JSD_bits": 0.06690904683429341
+      }
+    ]
+  },
+  "us_0325_trends": {
+    "yearly_trends": [
+      {
+        "year": 2003,
+        "n": 20720,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.792226943174082,
+        "H_indep_sdr_se": 0.03389569340988805,
+        "H_cl_te_bits": 19.132850767858596,
+        "H_cl_sdr_se": 0.08009409488040903,
+        "full_16attr_R2": 0.31976302130883594,
+        "dib_b20_H_T_bits": 3.848553848095702,
+        "dib_b20_I_TY_bits": 0.8321687804712707,
+        "dib_b20_R2": 0.31342338147655735,
+        "dib_b20_R2_sdr_se": 0.011153600493571112,
+        "mean_work_min": 221.57938921629315,
+        "mean_leisure_min": 259.9279594134542
+      },
+      {
+        "year": 2004,
+        "n": 13973,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.767180744773437,
+        "H_indep_sdr_se": 0.041590801164645,
+        "H_cl_te_bits": 19.10315914848991,
+        "H_cl_sdr_se": 0.11426500753425392,
+        "full_16attr_R2": 0.33321980211041613,
+        "dib_b20_H_T_bits": 4.0038150876793575,
+        "dib_b20_I_TY_bits": 0.8651684006003175,
+        "dib_b20_R2": 0.32517410925741097,
+        "dib_b20_R2_sdr_se": 0.01140410143017362,
+        "mean_work_min": 219.5809363057345,
+        "mean_leisure_min": 265.92930190803713
+      },
+      {
+        "year": 2005,
+        "n": 13038,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.809598756998017,
+        "H_indep_sdr_se": 0.03833176579323319,
+        "H_cl_te_bits": 19.1524066266414,
+        "H_cl_sdr_se": 0.11089522460736752,
+        "full_16attr_R2": 0.32176049779358395,
+        "dib_b20_H_T_bits": 4.040430934834209,
+        "dib_b20_I_TY_bits": 0.8258420511307951,
+        "dib_b20_R2": 0.3075831297077827,
+        "dib_b20_R2_sdr_se": 0.014347163598468599,
+        "mean_work_min": 221.86586305041513,
+        "mean_leisure_min": 263.0556549093468
+      },
+      {
+        "year": 2006,
+        "n": 12943,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.817742817905692,
+        "H_indep_sdr_se": 0.04234652092075424,
+        "H_cl_te_bits": 19.098577658426155,
+        "H_cl_sdr_se": 0.10569458035986669,
+        "full_16attr_R2": 0.33909860136774717,
+        "dib_b20_H_T_bits": 3.990281465788744,
+        "dib_b20_I_TY_bits": 0.8737217464242637,
+        "dib_b20_R2": 0.322891077305388,
+        "dib_b20_R2_sdr_se": 0.014933682081935223,
+        "mean_work_min": 224.82917973297947,
+        "mean_leisure_min": 259.8755418357689
+      },
+      {
+        "year": 2007,
+        "n": 12248,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.759070872222484,
+        "H_indep_sdr_se": 0.03821712664011705,
+        "H_cl_te_bits": 19.111125866591625,
+        "H_cl_sdr_se": 0.0948085434025391,
+        "full_16attr_R2": 0.31436565041711795,
+        "dib_b20_H_T_bits": 4.158822734962502,
+        "dib_b20_I_TY_bits": 0.8651618482617548,
+        "dib_b20_R2": 0.29420427285579953,
+        "dib_b20_R2_sdr_se": 0.016474322866980185,
+        "mean_work_min": 228.60273032468928,
+        "mean_leisure_min": 262.9839575252601
+      },
+      {
+        "year": 2008,
+        "n": 12723,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.912319271804794,
+        "H_indep_sdr_se": 0.04234251460092568,
+        "H_cl_te_bits": 19.19698197236866,
+        "H_cl_sdr_se": 0.1126775304787414,
+        "full_16attr_R2": 0.3107041493556202,
+        "dib_b20_H_T_bits": 3.884880561086436,
+        "dib_b20_I_TY_bits": 0.8460022514710529,
+        "dib_b20_R2": 0.29582611208345,
+        "dib_b20_R2_sdr_se": 0.014289009049074451,
+        "mean_work_min": 223.8481324975612,
+        "mean_leisure_min": 268.09990284592453
+      },
+      {
+        "year": 2009,
+        "n": 13133,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.907730424140247,
+        "H_indep_sdr_se": 0.04163053138507648,
+        "H_cl_te_bits": 19.38110405598575,
+        "H_cl_sdr_se": 0.09865392916511358,
+        "full_16attr_R2": 0.33548871028669414,
+        "dib_b20_H_T_bits": 4.0955097568166225,
+        "dib_b20_I_TY_bits": 0.8940243192212978,
+        "dib_b20_R2": 0.3232885666583927,
+        "dib_b20_R2_sdr_se": 0.01391432490326129,
+        "mean_work_min": 211.84009301206544,
+        "mean_leisure_min": 273.1401105275245
+      },
+      {
+        "year": 2010,
+        "n": 13260,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 24.03230216204565,
+        "H_indep_sdr_se": 0.042695673250134465,
+        "H_cl_te_bits": 19.41788582000591,
+        "H_cl_sdr_se": 0.10137337265878078,
+        "full_16attr_R2": 0.29069171263007465,
+        "dib_b20_H_T_bits": 3.830143840890218,
+        "dib_b20_I_TY_bits": 0.8217368781120333,
+        "dib_b20_R2": 0.28075527311385073,
+        "dib_b20_R2_sdr_se": 0.015342073706227456,
+        "mean_work_min": 209.85390961174022,
+        "mean_leisure_min": 268.58105809694666
+      },
+      {
+        "year": 2011,
+        "n": 12479,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.991150877762674,
+        "H_indep_sdr_se": 0.04239765393232973,
+        "H_cl_te_bits": 19.438332721294156,
+        "H_cl_sdr_se": 0.10564741004808946,
+        "full_16attr_R2": 0.310455257857995,
+        "dib_b20_H_T_bits": 3.6630271985773364,
+        "dib_b20_I_TY_bits": 0.8450523980079294,
+        "dib_b20_R2": 0.29377412007869197,
+        "dib_b20_R2_sdr_se": 0.014839034281671208,
+        "mean_work_min": 214.13330824242342,
+        "mean_leisure_min": 270.6369429033815
+      },
+      {
+        "year": 2012,
+        "n": 12443,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.983210693325066,
+        "H_indep_sdr_se": 0.04372924609073953,
+        "H_cl_te_bits": 19.28319723216256,
+        "H_cl_sdr_se": 0.10394220174109177,
+        "full_16attr_R2": 0.32515600536022404,
+        "dib_b20_H_T_bits": 3.88432253134593,
+        "dib_b20_I_TY_bits": 0.8741935309174476,
+        "dib_b20_R2": 0.3071430182583639,
+        "dib_b20_R2_sdr_se": 0.012533014267390138,
+        "mean_work_min": 212.06839318503603,
+        "mean_leisure_min": 277.3405995895288
+      },
+      {
+        "year": 2013,
+        "n": 11385,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.93647276918973,
+        "H_indep_sdr_se": 0.043674023744469284,
+        "H_cl_te_bits": 19.389310873759175,
+        "H_cl_sdr_se": 0.11413106718694625,
+        "full_16attr_R2": 0.33922941719168764,
+        "dib_b20_H_T_bits": 4.077990199147399,
+        "dib_b20_I_TY_bits": 0.9990749423785042,
+        "dib_b20_R2": 0.3214695412758868,
+        "dib_b20_R2_sdr_se": 0.014842310364251285,
+        "mean_work_min": 207.84349448337258,
+        "mean_leisure_min": 272.459407069348
+      },
+      {
+        "year": 2014,
+        "n": 11592,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.925135531018807,
+        "H_indep_sdr_se": 0.04190989991523302,
+        "H_cl_te_bits": 19.480396436022808,
+        "H_cl_sdr_se": 0.10961615209597143,
+        "full_16attr_R2": 0.33462229109950326,
+        "dib_b20_H_T_bits": 3.9145411619013912,
+        "dib_b20_I_TY_bits": 0.9281024571016117,
+        "dib_b20_R2": 0.3292390214458282,
+        "dib_b20_R2_sdr_se": 0.014629416264130566,
+        "mean_work_min": 215.68596945889547,
+        "mean_leisure_min": 275.69204569186115
+      },
+      {
+        "year": 2015,
+        "n": 10905,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.98519365713867,
+        "H_indep_sdr_se": 0.04153111371079288,
+        "H_cl_te_bits": 19.57782384215183,
+        "H_cl_sdr_se": 0.11976061137985575,
+        "full_16attr_R2": 0.32651505272917336,
+        "dib_b20_H_T_bits": 4.1015828619348085,
+        "dib_b20_I_TY_bits": 0.9062317571223579,
+        "dib_b20_R2": 0.30288753789847234,
+        "dib_b20_R2_sdr_se": 0.014618735215413554,
+        "mean_work_min": 211.52436267697013,
+        "mean_leisure_min": 271.8290921198741
+      },
+      {
+        "year": 2016,
+        "n": 10493,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.831208367758943,
+        "H_indep_sdr_se": 0.044245725865659606,
+        "H_cl_te_bits": 19.395932658580893,
+        "H_cl_sdr_se": 0.119247930565971,
+        "full_16attr_R2": 0.33453230951405677,
+        "dib_b20_H_T_bits": 4.052510466973624,
+        "dib_b20_I_TY_bits": 0.9899911394361587,
+        "dib_b20_R2": 0.3255575359745443,
+        "dib_b20_R2_sdr_se": 0.01598733229072746,
+        "mean_work_min": 216.55741103168083,
+        "mean_leisure_min": 268.41664172338153
+      },
+      {
+        "year": 2017,
+        "n": 10223,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.823271407685418,
+        "H_indep_sdr_se": 0.0455776285020873,
+        "H_cl_te_bits": 19.35356250212546,
+        "H_cl_sdr_se": 0.11249039397668335,
+        "full_16attr_R2": 0.3410103190471916,
+        "dib_b20_H_T_bits": 3.8639510142912123,
+        "dib_b20_I_TY_bits": 0.9161314021807785,
+        "dib_b20_R2": 0.3408199059626218,
+        "dib_b20_R2_sdr_se": 0.015602810940590739,
+        "mean_work_min": 215.11612468443568,
+        "mean_leisure_min": 275.33677912856285
+      },
+      {
+        "year": 2018,
+        "n": 9593,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.806432349448926,
+        "H_indep_sdr_se": 0.047140998342370434,
+        "H_cl_te_bits": 19.245188019437794,
+        "H_cl_sdr_se": 0.1214754211514081,
+        "full_16attr_R2": 0.32321147269012296,
+        "dib_b20_H_T_bits": 4.063574066947111,
+        "dib_b20_I_TY_bits": 0.930861834821005,
+        "dib_b20_R2": 0.32203987239075593,
+        "dib_b20_R2_sdr_se": 0.01601723346107871,
+        "mean_work_min": 214.22889479886638,
+        "mean_leisure_min": 277.6150798867793
+      },
+      {
+        "year": 2019,
+        "n": 9435,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.89822932906105,
+        "H_indep_sdr_se": 0.050401118179903996,
+        "H_cl_te_bits": 19.359109278581602,
+        "H_cl_sdr_se": 0.11711184610284113,
+        "full_16attr_R2": 0.321716481750542,
+        "dib_b20_H_T_bits": 3.9912724873226,
+        "dib_b20_I_TY_bits": 0.9690890473601657,
+        "dib_b20_R2": 0.3004030699073541,
+        "dib_b20_R2_sdr_se": 0.01789487268619148,
+        "mean_work_min": 216.774365626242,
+        "mean_leisure_min": 272.91025621449535
+      },
+      {
+        "year": 2020,
+        "n": 8782,
+        "has_replicate_weights": false,
+        "weight_var": "TU20FWGT",
+        "H_indep_marg_bits": 23.879297243012974,
+        "H_indep_sdr_se": NaN,
+        "H_cl_te_bits": 19.57450765120673,
+        "H_cl_sdr_se": NaN,
+        "full_16attr_R2": 0.3099943483786447,
+        "dib_b20_H_T_bits": 3.7814366965162853,
+        "dib_b20_I_TY_bits": 0.943928212311022,
+        "dib_b20_R2": 0.28153576904212363,
+        "dib_b20_R2_sdr_se": NaN,
+        "mean_work_min": 198.98425579239756,
+        "mean_leisure_min": 299.46808972930813
+      },
+      {
+        "year": 2021,
+        "n": 9087,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.805192796757797,
+        "H_indep_sdr_se": 0.04901636595131483,
+        "H_cl_te_bits": 19.382004402203563,
+        "H_cl_sdr_se": 0.1188917666271374,
+        "full_16attr_R2": 0.32653201391310416,
+        "dib_b20_H_T_bits": 4.061773329161079,
+        "dib_b20_I_TY_bits": 0.9619235664581742,
+        "dib_b20_R2": 0.31442667359524734,
+        "dib_b20_R2_sdr_se": 0.015795106234037213,
+        "mean_work_min": 209.94744184742046,
+        "mean_leisure_min": 281.9214370313833
+      },
+      {
+        "year": 2022,
+        "n": 8136,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.86473014733893,
+        "H_indep_sdr_se": 0.05400990480363834,
+        "H_cl_te_bits": 19.44860083190963,
+        "H_cl_sdr_se": 0.15144460873508178,
+        "full_16attr_R2": 0.31496329567433556,
+        "dib_b20_H_T_bits": 3.885484682915659,
+        "dib_b20_I_TY_bits": 0.918014297354742,
+        "dib_b20_R2": 0.30279404506300345,
+        "dib_b20_R2_sdr_se": 0.017575282751929253,
+        "mean_work_min": 210.05483087419742,
+        "mean_leisure_min": 278.478706193844
+      },
+      {
+        "year": 2023,
+        "n": 8548,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.78014080805062,
+        "H_indep_sdr_se": 0.04808779330361668,
+        "H_cl_te_bits": 19.38711636376523,
+        "H_cl_sdr_se": 0.14198386052838075,
+        "full_16attr_R2": 0.30611659904156885,
+        "dib_b20_H_T_bits": 3.7458588013747116,
+        "dib_b20_I_TY_bits": 0.9492784603498818,
+        "dib_b20_R2": 0.29965356731983994,
+        "dib_b20_R2_sdr_se": 0.017757801516397526,
+        "mean_work_min": 213.77297201056535,
+        "mean_leisure_min": 274.7556562185515
+      },
+      {
+        "year": 2024,
+        "n": 7669,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.80733861685594,
+        "H_indep_sdr_se": 0.05391318831071431,
+        "H_cl_te_bits": 19.380226859629058,
+        "H_cl_sdr_se": 0.14713347859440953,
+        "full_16attr_R2": 0.3025114953944529,
+        "dib_b20_H_T_bits": 3.839429865772238,
+        "dib_b20_I_TY_bits": 0.9015522806060494,
+        "dib_b20_R2": 0.2877534197970806,
+        "dib_b20_R2_sdr_se": 0.01853035178140105,
+        "mean_work_min": 205.50409507674476,
+        "mean_leisure_min": 268.7985446808684
+      },
+      {
+        "year": 2025,
+        "n": 6146,
+        "has_replicate_weights": true,
+        "weight_var": "TUFNWGTP",
+        "H_indep_marg_bits": 23.89078799473166,
+        "H_indep_sdr_se": 0.05930327281420375,
+        "H_cl_te_bits": 19.198821120372752,
+        "H_cl_sdr_se": 0.15178526260571948,
+        "full_16attr_R2": 0.2965392873139312,
+        "dib_b20_H_T_bits": 3.8934663574630988,
+        "dib_b20_I_TY_bits": 0.9768389977768452,
+        "dib_b20_R2": 0.2688938885330804,
+        "dib_b20_R2_sdr_se": 0.023373780718920163,
+        "mean_work_min": 198.9533171001935,
+        "mean_leisure_min": 274.6483320702644
+      }
+    ],
+    "income_2010p_robustness": [
+      {
+        "year": 2010,
+        "n": 13260,
+        "H_max_17_bits": 36.370377052296966,
+        "H_cl_17_bits": 22.994303769054913,
+        "H_cl_17_sdr_se": 0.10625155760731687,
+        "dib_b20_17_R2": 0.2797918713006251,
+        "dib_b20_17_R2_se": 0.0155021948568855
+      },
+      {
+        "year": 2015,
+        "n": 10905,
+        "H_max_17_bits": 36.28291421104663,
+        "H_cl_17_bits": 23.18408543657068,
+        "H_cl_17_sdr_se": 0.1279234426564117,
+        "dib_b20_17_R2": 0.31708227346787854,
+        "dib_b20_17_R2_se": 0.014339716128234333
+      },
+      {
+        "year": 2019,
+        "n": 9435,
+        "H_max_17_bits": 36.28291421104663,
+        "H_cl_17_bits": 22.917698688462,
+        "H_cl_17_sdr_se": 0.12879914634793863,
+        "dib_b20_17_R2": 0.3176602682539321,
+        "dib_b20_17_R2_se": 0.01654813470824118
+      },
+      {
+        "year": 2021,
+        "n": 9087,
+        "H_max_17_bits": 36.28291421104663,
+        "H_cl_17_bits": 22.846261195668937,
+        "H_cl_17_sdr_se": 0.13128379912049146,
+        "dib_b20_17_R2": 0.3103542035698852,
+        "dib_b20_17_R2_se": 0.016155738440712743
+      },
+      {
+        "year": 2024,
+        "n": 7669,
+        "H_max_17_bits": 36.28291421104663,
+        "H_cl_17_bits": 22.596282457134066,
+        "H_cl_17_sdr_se": 0.16365564366764468,
+        "dib_b20_17_R2": 0.2904487685201158,
+        "dib_b20_17_R2_se": 0.018183156318922693
+      },
+      {
+        "year": 2025,
+        "n": 6146,
+        "H_max_17_bits": 36.28291421104663,
+        "H_cl_17_bits": 22.40245365490213,
+        "H_cl_17_sdr_se": 0.17752904197769817,
+        "dib_b20_17_R2": 0.27460214463563404,
+        "dib_b20_17_R2_se": 0.023447702839194905
+      }
+    ]
+  },
+  "leakage_audit": {
+    "feasibility_math_assertions_passed": true,
+    "zero_cluster_hh_person_overlap_passed": true,
+    "train_only_category_maps_with_unk": true,
+    "module_f_kmeans_centroids_train_only": true,
+    "dib_inner_val_selection": true,
+    "seed": 2026
+  }
+}

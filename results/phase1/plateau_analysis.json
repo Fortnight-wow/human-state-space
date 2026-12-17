@@ -1,0 +1,260 @@
+{
+  "India": {
+    "Direct_HGBR": {
+      "alloc_R2": 0.6980040988478006,
+      "ci_low": 0.6909452373221991,
+      "ci_high": 0.7028253133406417,
+      "alloc_JSD_bits": 0.05360007961373392
+    },
+    "Archetype_HGB_K10": {
+      "alloc_R2": 0.6540500081878988,
+      "ci_low": 0.6469584274880253,
+      "ci_high": 0.6598553317009357
+    },
+    "threshold_within_1pct_relative": 0.6910240578593225,
+    "threshold_within_0.01_abs": 0.6880040988478006,
+    "first_K_within_1pct_rel": {
+      "K_budget": 1024,
+      "H_T_bits": 9.639339424070922,
+      "alloc_R2": 0.6916761902465278,
+      "ci_low": 0.6845810934070541,
+      "ci_high": 0.6967240461393738,
+      "delta_vs_Direct_HGBR": -0.006327908601272747,
+      "paired_ci_low": -0.0069861921092467805,
+      "paired_ci_high": -0.005557527317276906,
+      "marginal_ci_overlap": true,
+      "paired_ci_includes_zero": false
+    },
+    "interp_bits_within_1pct_rel": 9.174148198941381,
+    "first_K_within_0.01_abs": {
+      "K_budget": 256,
+      "H_T_bits": 7.711685459525322,
+      "alloc_R2": 0.6881478029813859,
+      "ci_low": 0.6806424682671747,
+      "ci_high": 0.6933171230768364,
+      "delta_vs_Direct_HGBR": -0.009856295866414677,
+      "paired_ci_low": -0.010695687578592522,
+      "paired_ci_high": -0.009128967222537459,
+      "marginal_ci_overlap": true,
+      "paired_ci_includes_zero": false
+    },
+    "interp_bits_within_0.01_abs": 7.676607158483666,
+    "first_K_marginal_CI_overlap": {
+      "K_budget": 256,
+      "H_T_bits": 7.711685459525322,
+      "alloc_R2": 0.6881478029813859,
+      "ci_low": 0.6806424682671747,
+      "ci_high": 0.6933171230768364,
+      "delta_vs_Direct_HGBR": -0.009856295866414677,
+      "paired_ci_low": -0.010695687578592522,
+      "paired_ci_high": -0.009128967222537459,
+      "marginal_ci_overlap": true,
+      "paired_ci_includes_zero": false
+    },
+    "first_K_paired_CI_includes_zero": null,
+    "KM_DirectPred_trajectory": [
+      {
+        "K_budget": 16,
+        "H_T_bits": 3.779655382943839,
+        "alloc_R2": 0.6583913641685131,
+        "ci_low": 0.6512239955426563,
+        "ci_high": 0.6648729492653604,
+        "delta_vs_Direct_HGBR": -0.0396127346792875,
+        "paired_ci_low": -0.04178444171188802,
+        "paired_ci_high": -0.037821757308511825,
+        "marginal_ci_overlap": false,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 32,
+        "H_T_bits": 4.751933055345557,
+        "alloc_R2": 0.6705692717884817,
+        "ci_low": 0.6633658862944578,
+        "ci_high": 0.6767750051887144,
+        "delta_vs_Direct_HGBR": -0.027434827059318878,
+        "paired_ci_low": -0.029106767890365797,
+        "paired_ci_high": -0.025812365098549565,
+        "marginal_ci_overlap": false,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 64,
+        "H_T_bits": 5.74927753890859,
+        "alloc_R2": 0.679175783008419,
+        "ci_low": 0.6720205130770793,
+        "ci_high": 0.6848963956205014,
+        "delta_vs_Direct_HGBR": -0.018828315839381604,
+        "paired_ci_low": -0.020061836466288455,
+        "paired_ci_high": -0.017638801786812378,
+        "marginal_ci_overlap": false,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 128,
+        "H_T_bits": 6.74289485168425,
+        "alloc_R2": 0.6841789900460021,
+        "ci_low": 0.6772486481927065,
+        "ci_high": 0.6899371500002367,
+        "delta_vs_Direct_HGBR": -0.013825108801798436,
+        "paired_ci_low": -0.014737666729423777,
+        "paired_ci_high": -0.01290543875439262,
+        "marginal_ci_overlap": false,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 256,
+        "H_T_bits": 7.711685459525322,
+        "alloc_R2": 0.6881478029813859,
+        "ci_low": 0.6806424682671747,
+        "ci_high": 0.6933171230768364,
+        "delta_vs_Direct_HGBR": -0.009856295866414677,
+        "paired_ci_low": -0.010695687578592522,
+        "paired_ci_high": -0.009128967222537459,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 512,
+        "H_T_bits": 8.685288361382337,
+        "alloc_R2": 0.6903387454207928,
+        "ci_low": 0.6830631108542894,
+        "ci_high": 0.6956313876763508,
+        "delta_vs_Direct_HGBR": -0.007665353427007804,
+        "paired_ci_low": -0.008314541633159945,
+        "paired_ci_high": -0.0069477323929104245,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 1024,
+        "H_T_bits": 9.639339424070922,
+        "alloc_R2": 0.6916761902465278,
+        "ci_low": 0.6845810934070541,
+        "ci_high": 0.6967240461393738,
+        "delta_vs_Direct_HGBR": -0.006327908601272747,
+        "paired_ci_low": -0.0069861921092467805,
+        "paired_ci_high": -0.005557527317276906,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      }
+    ]
+  },
+  "US_ATUS_2024": {
+    "Direct_HGBR": {
+      "alloc_R2": 0.33056397906636237,
+      "ci_low": 0.29717538109116315,
+      "ci_high": 0.3639525770415616,
+      "alloc_JSD_bits": 0.09960709783585295
+    },
+    "Archetype_HGB_K10": {
+      "alloc_R2": 0.31276401609552973,
+      "ci_low": 0.2820978472897229,
+      "ci_high": 0.34343018490133653
+    },
+    "threshold_within_1pct_relative": 0.32725833927569875,
+    "threshold_within_0.01_abs": 0.32056397906636236,
+    "first_K_within_1pct_rel": null,
+    "interp_bits_within_1pct_rel": null,
+    "first_K_within_0.01_abs": null,
+    "interp_bits_within_0.01_abs": null,
+    "first_K_marginal_CI_overlap": {
+      "K_budget": 16,
+      "H_T_bits": 3.8162075502421615,
+      "alloc_R2": 0.3138429205555259,
+      "ci_low": 0.2785932965671476,
+      "ci_high": 0.34909254454390415,
+      "delta_vs_Direct_HGBR": -0.016721058510836495,
+      "paired_ci_low": -0.029672535733969052,
+      "paired_ci_high": -0.0037695812877039363,
+      "marginal_ci_overlap": true,
+      "paired_ci_includes_zero": false
+    },
+    "first_K_paired_CI_includes_zero": null,
+    "KM_DirectPred_trajectory": [
+      {
+        "K_budget": 16,
+        "H_T_bits": 3.8162075502421615,
+        "alloc_R2": 0.3138429205555259,
+        "ci_low": 0.2785932965671476,
+        "ci_high": 0.34909254454390415,
+        "delta_vs_Direct_HGBR": -0.016721058510836495,
+        "paired_ci_low": -0.029672535733969052,
+        "paired_ci_high": -0.0037695812877039363,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 32,
+        "H_T_bits": 4.812111947059627,
+        "alloc_R2": 0.3134675420548191,
+        "ci_low": 0.2781164688725458,
+        "ci_high": 0.34881861523709234,
+        "delta_vs_Direct_HGBR": -0.017096437011543286,
+        "paired_ci_low": -0.02710563500687016,
+        "paired_ci_high": -0.0070872390162164105,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 64,
+        "H_T_bits": 5.675498817461818,
+        "alloc_R2": 0.3097764514096196,
+        "ci_low": 0.27436123482522917,
+        "ci_high": 0.3451916679940101,
+        "delta_vs_Direct_HGBR": -0.020787527656742744,
+        "paired_ci_low": -0.03194774363381287,
+        "paired_ci_high": -0.009627311679672616,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 128,
+        "H_T_bits": 6.562468034211917,
+        "alloc_R2": 0.3015935578635467,
+        "ci_low": 0.26320836542716897,
+        "ci_high": 0.3399787502999244,
+        "delta_vs_Direct_HGBR": -0.028970421202815677,
+        "paired_ci_low": -0.04656614941320701,
+        "paired_ci_high": -0.011374692992424343,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 256,
+        "H_T_bits": 7.364452390024198,
+        "alloc_R2": 0.26706709870367473,
+        "ci_low": 0.22105509573345522,
+        "ci_high": 0.31307910167389424,
+        "delta_vs_Direct_HGBR": -0.06349688036268764,
+        "paired_ci_low": -0.08955778569448303,
+        "paired_ci_high": -0.037435975030892236,
+        "marginal_ci_overlap": true,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 512,
+        "H_T_bits": 8.153917557556946,
+        "alloc_R2": 0.2249709104744695,
+        "ci_low": 0.17197956592444438,
+        "ci_high": 0.27796225502449456,
+        "delta_vs_Direct_HGBR": -0.10559306859189288,
+        "paired_ci_low": -0.14352645351548657,
+        "paired_ci_high": -0.06765968366829919,
+        "marginal_ci_overlap": false,
+        "paired_ci_includes_zero": false
+      },
+      {
+        "K_budget": 1024,
+        "H_T_bits": 8.79581846229993,
+        "alloc_R2": 0.14294500914114627,
+        "ci_low": 0.09308282487547155,
+        "ci_high": 0.192807193406821,
+        "delta_vs_Direct_HGBR": -0.1876189699252161,
+        "paired_ci_low": -0.2252226480801848,
+        "paired_ci_high": -0.1500152917702474,
+        "marginal_ci_overlap": false,
+        "paired_ci_includes_zero": false
+      }
+    ]
+  }
+}

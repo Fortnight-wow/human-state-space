@@ -1,0 +1,13 @@
+data/
+*.dat
+*.dta
+*.parquet
+*.csv.gz
+*.zip
+.env*
+*.aux
+*.log
+*.blg
+*.out
+__pycache__/
+.DS_Store

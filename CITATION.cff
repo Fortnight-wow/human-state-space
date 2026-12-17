@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or aggregate artifact release, please cite it using the metadata below."
+title: "Bounding the Reachable Human State Space: Empirical Entropy Cascades, Direct Regression Baselines, and Outcome-Conditioned Persona Compression"
+type: software
+authors:
+  - family-names: Jangid
+    given-names: Krishna Kumar
+    affiliation: "Indian Institute of Technology Bombay"
+    email: "25b3984@iitb.ac.in"
+license: MIT
+repository-code: "https://github.com/Fortnight-wow/human-state-space"
+date-released: "2026-12-17"
