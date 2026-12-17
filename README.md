@@ -1,6 +1,7 @@
 # Bounding the Reachable Human State Space: Empirical Entropy Cascades, Direct Regression Baselines, and Outcome-Conditioned Persona Compression
 
-**Code & Aggregate Artifact Repository:** https://github.com/Fortnight-wow/human-state-space
+The question that started this project: how many genuinely distinct human states exist once survey rules and correlations are accounted for and how many of those bits actually matter for predicting daily life?
+
 
 ## Summary
 
